@@ -7,7 +7,7 @@
 **Lock your microphone volume on Windows so no app can change it.**<br>
 A small tray app that holds each mic at the level you choose. When something moves it, MicLock puts it back within milliseconds and logs it.
 
-**[Download](https://github.com/PriyanshuGeTRekT/lock-microphone-volume-windows/releases/latest/download/MicLock.exe)** · [FAQ](#faq) · [Report a bug](https://github.com/PriyanshuGeTRekT/lock-microphone-volume-windows/issues/new?template=bug_report.yml)
+**[Download](https://github.com/PriyanshuGeTRekT/lock-microphone-volume-windows/releases/latest/download/MicLock.exe)** · [Video guide](https://youtu.be/GFwVHY64STI) · [FAQ](#faq) · [Report a bug](https://github.com/PriyanshuGeTRekT/lock-microphone-volume-windows/issues/new?template=bug_report.yml)
 
 [![Latest release](https://img.shields.io/github/v/release/PriyanshuGeTRekT/lock-microphone-volume-windows?style=flat-square&color=22D3C5)](https://github.com/PriyanshuGeTRekT/lock-microphone-volume-windows/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/PriyanshuGeTRekT/lock-microphone-volume-windows/total?style=flat-square&color=22D3C5)](https://github.com/PriyanshuGeTRekT/lock-microphone-volume-windows/releases)
@@ -51,7 +51,11 @@ It needs the .NET Framework 4.8, which Windows 10 and 11 already include.
 > **Windows SmartScreen:** MicLock isn't code-signed, so the first time you run it Windows may show
 > *"Windows protected your PC"*. Click **More info**, then **Run anyway**. The full source is in this repo, so you can also build it yourself.
 
-<!-- VIDEO -->
+## Watch the guide
+
+<a href="https://youtu.be/GFwVHY64STI"><img src="https://img.youtube.com/vi/GFwVHY64STI/maxresdefault.jpg" width="560" alt="Watch the video guide"></a>
+
+Prefer it short? Watch the Shorts: [Short #1](https://youtube.com/shorts/-1EQr4_oWwM) · [Short #2](https://youtube.com/shorts/2vDQigfE4T8)
 
 ## Screenshots
 
