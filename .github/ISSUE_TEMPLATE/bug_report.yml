@@ -1,0 +1,83 @@
+name: Bug report
+description: Something in MicLock doesn't work
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. The details below are what usually make a bug reproducible,
+        so please fill in as much as you can.
+
+        **Before you paste anything:** paths such as `C:\Users\yourname\AppData\Roaming\MicLock\settings.ini`
+        contain your Windows username. Issues are public and permanent, so please replace your username
+        with `USERNAME` in anything you paste (paths, settings, logs, screenshots).
+
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Run `winver` and copy the version and build.
+      placeholder: Windows 11 24H2 (build 26100)
+    validations:
+      required: true
+
+  - type: input
+    id: app-version
+    attributes:
+      label: MicLock version
+      description: Shown at the bottom of the Settings window.
+      placeholder: 1.0.0
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Opened MicLock
+        2. Locked my mic at 60%
+        3. Joined a call in ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: What happened instead? Screenshots help (blank out your username).
+    validations:
+      required: true
+
+  - type: textarea
+    id: devices
+    attributes:
+      label: Microphone and apps
+      description: Which microphone is it (USB, headset, Bluetooth, built-in, virtual), and which apps were using it?
+      placeholder: USB headset mic, Discord and Chrome open
+
+  - type: textarea
+    id: settings
+    attributes:
+      label: settings.ini (optional)
+      description: |
+        Settings → *Open settings folder*, then paste `settings.ini`. Replace your username with `USERNAME` first.
+      render: ini
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs (optional)
+      description: |
+        The matching lines from `activity.log`, and `error.log` if there is one (same folder). They contain the names
+        of your mics and of apps that were open, so remove anything you don't want public, and replace your username
+        with `USERNAME`.
+      render: text
